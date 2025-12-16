@@ -1,0 +1,51 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZP_GOODS_ITEM with
+{
+  @UI.facet: [{ id: 'ABC',
+                purpose: #STANDARD,
+                type: #IDENTIFICATION_REFERENCE,
+                label: 'Item Details',
+                position: 10
+              }]
+
+  @UI.hidden: true
+  Mblnr;
+  @UI.hidden: true
+  Mjahr;
+  @UI.hidden: true
+  Zeile;
+  @UI.lineItem: [{ label: 'Material', position: 10 }]
+  @UI.identification: [{ label: 'Material', position: 10  }]
+  Matnr;
+  @UI.lineItem: [{ label: 'Source Plant', position: 20 }]
+  @UI.identification: [{ label: 'Source Plant', position: 20 }]
+  Splant;
+  @UI.lineItem: [{ label: 'Storage Location', position: 30 }]
+  @UI.identification: [{ label: 'Storage Location', position: 30 }]
+  Lgort;
+  @UI.lineItem: [{ label: 'Movement type', position: 40 }]
+  @UI.identification: [{ label: 'Movemen type', position: 40 }]
+  Bwart;
+  @UI.lineItem: [{ label: 'Purchasing Order', position: 50 }]
+  @UI.identification: [{ label: 'Purchasing Order', position: 50 }]
+  Ebeln;
+  @UI.lineItem: [{ label: 'Purchasing Item', position: 60 }]
+  @UI.identification: [{ label: 'Purchasing Item', position: 60 }]
+  Ebelp;
+  @UI.lineItem: [{ label: 'Value', position: 70 }]
+  @UI.identification: [{ label: 'Value', position: 70 }]
+  Gmrdt;
+  @UI.lineItem: [{ label: 'Reason', position: 80 }]
+  @UI.identification: [{ label: 'Reason', position: 80 }]
+  Grund;
+  @UI.lineItem: [{ label: 'Quantity', position: 90 }]
+  @UI.identification: [{ label: 'Quantity', position: 90 }]
+  Fkimg;
+  @UI.lineItem: [{ label: 'Unit of Measure', position: 100 }]
+  @UI.identification: [{ label: 'Unit of Measure', position: 100 }]
+  Meins;
+  @UI.lineItem: [{ label: 'Invoice', position: 110,importance: #HIGH}]
+  @UI.identification: [{ label: 'Invoice', position: 110,importance: #HIGH}]
+  DelvInc;
+
+}

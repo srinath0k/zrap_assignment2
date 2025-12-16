@@ -1,0 +1,43 @@
+managed implementation in class zbp_r_goods_header1 unique;
+strict ( 2 );
+with draft;
+define behavior for ZR_GOODS_HEADER //alias <alias_name>
+//persistent table zkmd_header
+with unmanaged save
+draft table zgoods_d
+late numbering
+lock master
+total etag Lastchangedat
+authorization master ( instance )
+etag master Totallastchangedat
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) Mblnr, Mjahr;
+  association _item { create; with draft;}
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+}
+
+define behavior for ZR_GOODS_ITEM //alias <alias_name>
+//persistent table zkmd_item
+with unmanaged save
+draft table zgoods_d_item
+late numbering
+lock dependent by _HEADER
+authorization dependent by _HEADER
+etag master Lastchangedat
+{
+  update;
+  delete;
+  field ( readonly ) Mblnr, Mjahr, Zeile;
+  association _HEADER{ with draft;}
+  mapping for zkmd_item corresponding{
+        DelvInc = delv_inc;
+   }
+ }

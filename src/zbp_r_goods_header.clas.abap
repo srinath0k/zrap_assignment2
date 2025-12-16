@@ -1,0 +1,5 @@
+CLASS zbp_r_goods_header DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zr_goods_header.
+ENDCLASS.
+
+CLASS zbp_r_goods_header IMPLEMENTATION.
+ENDCLASS.

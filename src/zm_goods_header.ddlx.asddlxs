@@ -1,0 +1,39 @@
+@Metadata.layer: #CUSTOMER
+annotate entity ZP_GOODS_HEADER with
+{
+  @UI.facet: [{ id: 'Header',
+                purpose: #STANDARD,
+                type: #LINEITEM_REFERENCE,
+                targetElement: '_item',
+                label: 'Item Details',
+                position: 10 },
+              { id: 'Item',
+                purpose: #STANDARD,
+                type: #IDENTIFICATION_REFERENCE,
+                label: 'Header Details',
+                position:10
+              }
+
+              ]
+
+  @UI.lineItem: [{ label: 'Docuemnt No', position: 10 }]
+  Mblnr;
+  @UI.lineItem: [{ label: 'Docuemnt Year', position: 20 }]
+  Mjahr;
+  @UI.lineItem: [{ label: 'Reference Document', position: 30 }]
+  @UI.identification: [{ label: 'Reference Document', position: 30  }]
+  Xblnr;
+  @UI.lineItem: [{ label: 'Vendor', position: 40 }]
+  @UI.identification: [{ label: 'Vendor', position: 40  }]
+  Lifnr;
+  @UI.lineItem: [{ label: 'Code', position: 50 }]
+  @UI.identification: [{ label: 'Code', position: 50 }]
+  Gmcode;
+  @UI.lineItem: [{ label: 'Receving Plant', position: 60 }]
+  @UI.identification: [{ label: 'Receving Plant', position: 60 }]
+  Rplant;
+  @UI.lineItem: [{ label: 'Header Text', position: 70 }]
+  @UI.identification:  [{ label: 'Header Text', position: 70 }]
+  Bktxt;
+
+}

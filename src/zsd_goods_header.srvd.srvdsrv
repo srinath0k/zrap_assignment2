@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definaiton for Goods Header'
+define service ZSD_GOODS_HEADER {
+  expose ZP_GOODS_HEADER;
+  expose ZP_GOODS_ITEM;
+}
